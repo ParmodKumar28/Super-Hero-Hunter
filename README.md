@@ -1,63 +1,63 @@
-# Super_Hero_Hunter
-This is a project on Superhero Hunter on Marvel API
+# Super Hero Hunter
 
-A web application that allows users to search for their favorite superheroes and add them to their list of favorites. This project uses the Marvel API to fetch superhero data.
+A superhero search app built with plain JavaScript and the Marvel API. Search for heroes, read their details and save your favourites.
 
-## Table of Contents
+**Video demo:** https://youtu.be/n-gV5pB14bE
 
-- [Introduction](#introduction)
-- [Features](#features)
-- [Demo](#demo)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Persistence](#persistence)
-- [Contributing](#contributing)
-
-## Introduction
-
-Super Hero Hunter is a web application developed using vanilla JavaScript. It leverages the Marvel API to fetch information about superheroes. Users can see home page with Superheroes and can search for superheroes, view detailed information about them, and add them to their list of favorite superheroes.
+![Super Hero Hunter home page](docs/screenshots/home.png)
 
 ## Features
-- Home page shows Superheroes cards.
-- Search for superheroes by name.
-- View detailed information about each superhero, including their name, photo, biography, comics, events, series, and stories.
-- Add superheroes to your list of favorite superheroes.
-- Remove superheroes from your list of favorite superheroes.
 
-## Demo
+- Browse superheroes on the home page
+- Search by name, with results that update as you type
+- Details page with bio, comics, events and stories
+- Add and remove favourites, saved in your browser
 
-Watch a brief demo of the Super Hero Hunter application on [YouTube](https://youtu.be/n-gV5pB14bE).
+## Screenshots
 
-## Installation
+*The heroes shown here are made-up sample data.*
 
-To run the project locally, follow these steps:
+**Hero details**
 
-1. Clone the GitHub repository:
+![Hero details page](docs/screenshots/details.png)
 
-   ```bash
-   git clone https://github.com/ParmodKumar28/Super_Hero_Hunter.git
-   ```
+**Favourites**
 
-2. Open the project directory:
+![Favourites page](docs/screenshots/favourites.png)
 
-   ```bash
-   cd Super_Hero_Hunter
-   ```
+## Tech Stack
 
-3. Open the `index.html` file in your web browser to launch the application.
+| Part | Technology |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript |
+| Styling | Bootstrap 5, Font Awesome |
+| Data | Marvel API |
+| Saved favourites | `localStorage` |
 
-## Usage
-- Home page shows the Superheroes.
-- Enter a superhero name in the search bar to search for superheroes.
-- Click the "More Info" button on a superhero card to view detailed information about that superhero.
-- Click the heart icon to add a superhero to your list of favorite superheroes.
-- Visit the "Favourites" page to see your list of favorite superheroes.
-- Click the "Remove" button to remove a superhero from your list of favorite superheroes.
+## Getting Started
 
-## Persistence
+```bash
+git clone https://github.com/ParmodKumar28/Super-Hero-Hunter.git
+cd Super-Hero-Hunter
+```
 
-The list of favorite superheroes is stored locally using `localStorage`. This means your favorite superheroes will persist even after closing the browser.
+Open `index.html` in your browser. There is nothing to install.
 
-## Contributing
+## Project Structure
 
-Contributions are welcome! If you have any improvements or suggestions, please create a pull request.
+```
+Super-Hero-Hunter/
+├── index.html        # Home page and search
+├── character.html    # Hero details
+├── favourites.html   # Saved favourites
+├── script.js         # API calls, search and favourites
+└── style.css
+```
+
+## Good to Know
+
+Marvel closed its public API in late 2025, so the app no longer loads heroes. The code and the video show how it worked. This is a learning project and is not connected to Marvel.
+
+## Author
+
+**Parmod Kumar** – [@ParmodKumar28](https://github.com/ParmodKumar28)
